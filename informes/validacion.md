@@ -19,6 +19,8 @@ La cobertura se limita a src/commalaga. No cubre por sí sola el CSS, todas las 
 
 La primera ejecución de GitHub Actions encontró una llamada privada `_append` en una prueba, incompatible con Pandas 3. Se sustituyó por `pd.concat` y se fijaron las versiones principales comprobadas, también para reproducir los resultados ML. El historial conserva esa corrección. La validación remota final se enlaza en informes/ci_github.json.
 
+Ejecución remota aprobada: https://github.com/EddySantanaBootcamp3/COMMALAGA-SEVILLA/actions/runs/50157139367 sobre el commit `9e32148515727be38f8610209497b9f4ce0b4226`.
+
 ## Restricciones materiales
 
 1. Cuatro fechas históricas no permiten estimar la movilidad actual ni generalizar a otros festivos o estaciones.

@@ -1,0 +1,9 @@
+{
+  "workflow": "Pruebas y aplicación",
+  "run_url": "https://github.com/EddySantanaBootcamp3/COMMALAGA-SEVILLA/actions/runs/50157139367",
+  "commit": "9e32148515727be38f8610209497b9f4ce0b4226",
+  "status": "completed",
+  "conclusion": "success",
+  "tests_passed": 25,
+  "core_coverage_percent": 98.86
+}
