@@ -1,4 +1,5 @@
 import numpy as np
+import pandas as pd
 import pytest
 from commalaga.validation import validate_flows
 
@@ -13,5 +14,5 @@ def test_rejects_bad_values(sample_flows,column,value):
 
 def test_empty_null_duplicates_and_missing_columns(sample_flows):
     f=sample_flows.copy();f.loc[0,"trips"]=np.nan
-    for bad in [f,sample_flows.iloc[:0],sample_flows.drop(columns="trips"),sample_flows._append(sample_flows.iloc[[0]])]:
+    for bad in [f,sample_flows.iloc[:0],sample_flows.drop(columns="trips"),pd.concat([sample_flows,sample_flows.iloc[[0]]])]:
         with pytest.raises(ValueError):validate_flows(bad)

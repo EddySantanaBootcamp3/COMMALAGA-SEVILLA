@@ -1,6 +1,6 @@
 # Instalación y reproducción
 
-Usar Python 3.11 o 3.12 de 64 bits. Clonar el repositorio, crear `.venv` y ejecutar `python -m pip install -e ".[dev]"`. Las dependencias se declaran en pyproject.toml; requirements.txt apunta a ese proyecto. El archivo `informes/entorno.txt` registra las versiones realmente comprobadas.
+Usar Python 3.11 o 3.12 de 64 bits. Clonar el repositorio, crear `.venv` y ejecutar `python -m pip install -e ".[dev]"`. Las dependencias principales se fijan en pyproject.toml a las versiones comprobadas para conservar los resultados; requirements.txt apunta a ese proyecto. El archivo `informes/entorno.txt` registra las versiones realmente comprobadas.
 
 ## Ejecución
 

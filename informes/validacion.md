@@ -15,6 +15,10 @@ Comprobación del 17 de diciembre de 2026. Entorno: Python 3.12.16, Linux.
 
 La cobertura se limita a src/commalaga. No cubre por sí sola el CSS, todas las interacciones del navegador, scripts auxiliares ni conformidad WCAG. El informe conserva una advertencia de deprecación del plugin anyio/pytest del entorno, sin fallo de pruebas.
 
+## Compatibilidad y ejecución remota
+
+La primera ejecución de GitHub Actions encontró una llamada privada `_append` en una prueba, incompatible con Pandas 3. Se sustituyó por `pd.concat` y se fijaron las versiones principales comprobadas, también para reproducir los resultados ML. El historial conserva esa corrección. La validación remota final se enlaza en informes/ci_github.json.
+
 ## Restricciones materiales
 
 1. Cuatro fechas históricas no permiten estimar la movilidad actual ni generalizar a otros festivos o estaciones.

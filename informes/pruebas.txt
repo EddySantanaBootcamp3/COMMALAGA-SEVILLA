@@ -22,4 +22,4 @@ src/commalaga/visualization.py      42      2    95%   24, 36
 TOTAL                              264      3    99%
 Coverage JSON written to file informes/cobertura.json
 Required test coverage of 85.0% reached. Total coverage: 98.86%
-25 passed, 1 warning in 12.54s
+25 passed, 1 warning in 12.45s
