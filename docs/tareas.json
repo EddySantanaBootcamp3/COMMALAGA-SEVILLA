@@ -1,0 +1,200 @@
+[
+  {
+    "id": "M01",
+    "title": "[Málaga] Fuentes y contrato de datos",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Comprobar archivos, fechas, hashes y la relación INE–MITMA. Explicar por qué no se elimina _AM.",
+    "file": "src/commalaga/acquisition.py"
+  },
+  {
+    "id": "M02",
+    "title": "[Málaga] Limpieza, validación y cartografía",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Reproducir la agregación de dimensiones, validar la clave y comprobar geometrías, CRS y miembros de zonas.",
+    "file": "src/commalaga/validation.py"
+  },
+  {
+    "id": "M03",
+    "title": "[Málaga] EDA y hallazgos",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Ejecutar el notebook provincial, revisar ausentes, distribuciones, extremos y evolución de las cuatro fechas.",
+    "file": "notebooks/malaga_eda.ipynb"
+  },
+  {
+    "id": "M04",
+    "title": "[Málaga] Flujos y dependencia",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Reproducir ranking, medias por día y denominador nacional; distinguir regla dormitorio de clasificación oficial.",
+    "file": "src/commalaga/analysis.py"
+  },
+  {
+    "id": "M05",
+    "title": "[Málaga] Comparación de días",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Explicar porcentajes con base cero, cambios de ranking y límites de comparar laborables con domingos.",
+    "file": "src/commalaga/analysis.py"
+  },
+  {
+    "id": "M06",
+    "title": "[Málaga] Aplicación y exportación",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Probar filtros, mapa, ranking, tablas y CSV; explicar cómo comparten la misma selección.",
+    "file": "streamlit_app.py"
+  },
+  {
+    "id": "M07",
+    "title": "[Málaga] Machine Learning y negocio",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Reproducir StandardScaler, KMeans/Ward, codo, silueta y estabilidad; formular un uso de negocio y sus límites.",
+    "file": "src/commalaga/clustering.py"
+  },
+  {
+    "id": "M08",
+    "title": "[Málaga] Pruebas, manuales y defensa",
+    "owner": "Eddy",
+    "branch": "malaga",
+    "color": "Azul",
+    "description": "Ejecutar tests, comprender cobertura, revisar accesibilidad y preparar diez minutos de explicación provincial.",
+    "file": "tests/test_snapshot_app.py"
+  },
+  {
+    "id": "S01",
+    "title": "[Sevilla] Fuentes y contrato de datos",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Comprobar archivos, fechas, hashes y la relación INE–MITMA. Explicar por qué no se elimina _AM.",
+    "file": "src/commalaga/acquisition.py"
+  },
+  {
+    "id": "S02",
+    "title": "[Sevilla] Limpieza, validación y cartografía",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Reproducir la agregación de dimensiones, validar la clave y comprobar geometrías, CRS y miembros de zonas.",
+    "file": "src/commalaga/validation.py"
+  },
+  {
+    "id": "S03",
+    "title": "[Sevilla] EDA y hallazgos",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Ejecutar el notebook provincial, revisar ausentes, distribuciones, extremos y evolución de las cuatro fechas.",
+    "file": "notebooks/sevilla_eda.ipynb"
+  },
+  {
+    "id": "S04",
+    "title": "[Sevilla] Flujos y dependencia",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Reproducir ranking, medias por día y denominador nacional; distinguir regla dormitorio de clasificación oficial.",
+    "file": "src/commalaga/analysis.py"
+  },
+  {
+    "id": "S05",
+    "title": "[Sevilla] Comparación de días",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Explicar porcentajes con base cero, cambios de ranking y límites de comparar laborables con domingos.",
+    "file": "src/commalaga/analysis.py"
+  },
+  {
+    "id": "S06",
+    "title": "[Sevilla] Aplicación y exportación",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Probar filtros, mapa, ranking, tablas y CSV; explicar cómo comparten la misma selección.",
+    "file": "streamlit_app.py"
+  },
+  {
+    "id": "S07",
+    "title": "[Sevilla] Machine Learning y negocio",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Reproducir StandardScaler, KMeans/Ward, codo, silueta y estabilidad; formular un uso de negocio y sus límites.",
+    "file": "src/commalaga/clustering.py"
+  },
+  {
+    "id": "S08",
+    "title": "[Sevilla] Pruebas, manuales y defensa",
+    "owner": "Carol",
+    "branch": "sevilla",
+    "color": "Rojo",
+    "description": "Ejecutar tests, comprender cobertura, revisar accesibilidad y preparar diez minutos de explicación provincial.",
+    "file": "tests/test_snapshot_app.py"
+  },
+  {
+    "id": "C01",
+    "title": "[Común] Arquitectura común e integración",
+    "owner": "Eddy",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Acordar contrato, funciones comunes y revisiones; comprobar que ambas provincias usan el mismo motor.",
+    "file": "docs/arquitectura.md"
+  },
+  {
+    "id": "C02",
+    "title": "[Común] Identidad y manual de diseño",
+    "owner": "Eddy",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Mantener el logo y la paleta originales. Cotejar portada y probar tamaños de pantalla; Carol revisa coherencia.",
+    "file": "docs/manual_diseno.md"
+  },
+  {
+    "id": "C03",
+    "title": "[Común] Demo y accesibilidad",
+    "owner": "Carol",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Ensayar cambio presentación–app, teclado, zoom, contraste y tablas; Eddy revisa.",
+    "file": "docs/accesibilidad.md"
+  },
+  {
+    "id": "C04",
+    "title": "[Común] Documentación y trazabilidad",
+    "owner": "Carol",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Revisar fuentes, licencias, diccionario y README; Eddy comprueba rutas y comandos.",
+    "file": "docs/fuentes.md"
+  },
+  {
+    "id": "C05",
+    "title": "[Común] Copia de aprendizaje y revisión cruzada",
+    "owner": "Eddy",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Preparar copia separada, sin atribuir retrospectivamente el trabajo de la referencia. Carol valida el plan.",
+    "file": "docs/copia_aprendizaje.md"
+  },
+  {
+    "id": "C06",
+    "title": "[Común] Presentación y preguntas compartidas",
+    "owner": "Carol",
+    "branch": "main",
+    "color": "Verde",
+    "description": "Acordar introducción, cierre, tiempos y preguntas; ambos revisan negocio, proceso y código.",
+    "file": "presentacion/guion.md"
+  }
+]
